@@ -99,7 +99,7 @@ The project contains 7 relational tables:
 - Applying window functions.
 - Generating business insights from banking data.
 
-##Conclusion
+##Conclusion  
 This project demonstrates the use of SQL for retail banking data analysis. It helps understand customer behavior, transaction activities, loan repayment patterns and branch performance.
 
 
