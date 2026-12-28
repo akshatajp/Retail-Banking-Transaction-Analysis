@@ -1,16 +1,19 @@
 #Retail Banking Transaction Analysis
 
-##Project Overview  
+##Project Overview 
+
 This project focuses on analyzing retail banking data using MySQL to understand customer behavior, account activities, transaction patterns, loan performance and branch operations.
 
 The objective is to generate meaningful business insights that can help banks improve operational efficiency and support better decision-making.
 
 ##Business Problem 
+
 Banks handle large amounts of customer, account, transaction and loan data. Analyzing this data helps identify customer activity, transaction trends, loan repayment behavior and business performance.
 
 This project uses SQL queries to analyze banking data and answer important business questions.
 
 ##Project Objectives
+
 - Analyze customer profiles and segmentation.
 - Understand account usage and branch activities.
 - Identify transaction patterns and trends.
@@ -20,11 +23,13 @@ This project uses SQL queries to analyze banking data and answer important busin
 - Generate key business insights using SQL.
 
 ##Tools & Technologies
+
 - MySQL
 - MySQL Workbench
 - SQL
 
 ##Database Tables
+
 The project contains 7 relational tables:
 
 1.Branches
@@ -38,17 +43,20 @@ The project contains 7 relational tables:
 ##SQL Analysis Performed
 
 ###1.Customer Profile & Segmentation
+
 - Customer distribution by segment, gender, city and state.
 - Average income and credit score by segment.
 - Customer tenure and account ownership.
 
 ###2.Account & Branch Analysis
+
 - Number of accounts by type.
 - Total and average account balance.
 - Branch-wise account distribution.
 - Active and closed accounts.
 
 ###3.Transaction Analysis
+
 - Transaction count and amount by type.
 - Transaction activity by channel.
 - Monthly transaction trends.
@@ -56,6 +64,7 @@ The project contains 7 relational tables:
 - Failed transaction analysis.
 
 ###4.Loan Performance Analysis
+
 - Number of loans by type.
 - Outstanding loan balance.
 - Loan repayment behavior.
@@ -63,6 +72,7 @@ The project contains 7 relational tables:
 - Branch-wise loan performance.
 
 ###5.Advanced Business Analysis
+
 - Top customers by transaction value.
 - Customers with no transactions.
 - Card utilization rate.
@@ -70,6 +80,7 @@ The project contains 7 relational tables:
 - Branch-wise customer and loan analysis.
 
 ###6.Window Functions
+
 - Customer ranking by annual income.
 - Branch ranking by account balance.
 - Running total of monthly transactions.
@@ -77,6 +88,7 @@ The project contains 7 relational tables:
 - Customer ranking within each segment.
 
 ##Key Business KPIs
+
 - Total Customers
 - Total Accounts
 - Total Transactions
@@ -88,10 +100,12 @@ The project contains 7 relational tables:
 - Late Loan Payments
 
 ###Project Files
+
 - SQL source code
 - Dataset CSV files
 
 ##Key Learnings
+
 - Database creation and table relationships.
 - Importing CSV datasets into MySQL.
 - Writing SQL queries for business analysis.
@@ -99,7 +113,8 @@ The project contains 7 relational tables:
 - Applying window functions.
 - Generating business insights from banking data.
 
-##Conclusion  
+##Conclusion 
+
 This project demonstrates the use of SQL for retail banking data analysis. It helps understand customer behavior, transaction activities, loan repayment patterns and branch performance.
 
 
