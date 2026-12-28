@@ -1,11 +1,11 @@
 #Retail Banking Transaction Analysis
 
-##Project Overview 
+##Project Overview  
 This project focuses on analyzing retail banking data using MySQL to understand customer behavior, account activities, transaction patterns, loan performance and branch operations.
 
 The objective is to generate meaningful business insights that can help banks improve operational efficiency and support better decision-making.
 
-##Business Problem
+##Business Problem 
 Banks handle large amounts of customer, account, transaction and loan data. Analyzing this data helps identify customer activity, transaction trends, loan repayment behavior and business performance.
 
 This project uses SQL queries to analyze banking data and answer important business questions.
